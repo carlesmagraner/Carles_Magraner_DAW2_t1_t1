@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carles Magraner - DAW2 t1 t1</title>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- SweetAlert2 -->
+  <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+
+<body>
+  <header class="top">
+    <h1>Productos (DummyJSON)</h1>
+
+    <section class="filters">
+      <label>
+        Precio mínimo
+        <input type="number" id="minPrice" min="0" value="0" />
+      </label>
+
+      <label>
+        Categoría
+        <select id="categorySelect">
+          <option value="">Todas</option>
+        </select>
+      </label>
+
+      <label>
+        Marca
+        <select id="brandSelect">
+          <option value="">Todas</option>
+        </select>
+      </label>
+
+      <button id="applyFilterBtn">Aplicar filtro</button>
+    </section>
+  </header>
+
+  <main class="layout">
+    <section class="results">
+      <h2>Resultados</h2>
+      <div id="resultsGrid" class="grid"></div>
+      <p id="emptyResults" class="muted" hidden>No hay productos con esos filtros.</p>
+    </section>
+
+    <aside class="cart">
+      <h2>Carrito</h2>
+      <ul id="cartList" class="cartList"></ul>
+      <div class="cartFooter">
+        <div>Total: <strong><span id="cartTotal">0</span> €</strong></div>
+        <button id="buyBtn" class="buyBtn">Comprar</button>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
